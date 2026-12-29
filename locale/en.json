@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "QQ Bot (dsh-qqbot)",
-    "description": "Chat with DeepSeek Harness in QQ private and group chats."
+    "title": "QQ Bot · cross-session relay",
+    "description": "Chat with DeepSeek Harness in QQ. In a private chat, send ##workspace to switch to that workspace's session and relay text and files both ways; ##main returns; includes the cross-conversation AI permission review mode."
   }
 }

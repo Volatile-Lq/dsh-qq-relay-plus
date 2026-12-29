@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "QQ 机器人 (dsh-qqbot)",
-    "description": "在 QQ 私聊和群聊里直接对话 DeepSeek Harness。"
+    "title": "QQ 机器人 · 跨会话中转",
+    "description": "在 QQ 私聊或群聊里对话 DeepSeek Harness；私聊发送 ##工作区 可切换会话并双向中转文字与文件，##main 返回；含跨对话 AI 权限审查模式。"
   }
 }

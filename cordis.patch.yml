@@ -1,6 +1,6 @@
-# dsh-im-qqbot bundle patch
+# dsh-qq-relay bundle patch（基于 @tencent-connect/dsh-qqbot 0.5.6 修改）
 #
-# 当本包通过 `dsh plugin --profile <name> add @tencent-connect/dsh-qqbot` 安装后，
+# 当本包通过 DSH 插件机制安装到 profile 后，
 # dsh 启动时自动加载此 patch。
 #
 # 环境变量：
@@ -12,7 +12,7 @@
 # ── 插入 im-qqbot 插件行 ──
 - insert:
     - id: im-qqbot
-      name: '@tencent-connect/dsh-qqbot'
+      name: 'dsh-qq-relay'
       config:
         appId: __FROM_ENV__
         appSecret: __FROM_ENV__
@@ -20,8 +20,26 @@
         # 用户可通过 /model 命令在聊天中切换
         requireMention: true
         textChunkLimit: 4500
-        sessionIdleTimeout: 0
+        sessionIdleTimeout: 1800000
         maxQueue: 20
         processingTimeoutMs: 1800000
         historyLimit: 10
         debug: false
+- id: permission
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+      cross-review:
+        sandbox: workspace-write
+        approval: ask
+        name: 跨对话 AI 审查
+        description: 审批请求先由 AI 审查；低风险自动放行，其余通过 QQ 卡片确认。
+
