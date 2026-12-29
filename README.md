@@ -113,6 +113,21 @@ Host 的 `request_secret` 默认只在 Harness 网页显示密钥输入卡片。
 
 本仓库为包含运行产物的修改版（`lib/`、`locale/`、`assets/`），**不包含 `node_modules`，也不包含上游的 TypeScript 源码/构建脚本**。
 
+### 方法一：AI 提示词安装（推荐）
+
+把下面整段复制给能读写本机文件、执行命令的 AI（例如 DeepSeek Harness 内的助手）：
+
+```text
+帮我安装 DeepSeek Harness 插件 dsh-qq-relay-plus：
+https://github.com/Volatile-Lq/dsh-qq-relay-plus
+
+按仓库 README 的安装步骤装入当前 DSH profile 并启用，完成后用中文告诉我结果和需要我做的下一步。
+```
+
+> 环境说明：需要可用的 DeepSeek Harness 环境、Node.js 20.3+（`package.json` 的 `engines.node`）以及 pnpm 或 npm；仓库不包含 `node_modules`，依赖需在安装时获取。首次使用需按 DSH 提示完成 QQ 机器人绑定，并在权限预设中选择「跨对话 AI 审查」。以上环境要求与检查写在提示词之外，提示词本身不包含环境检测步骤。
+
+### 方法二：手动安装
+
 1. 准备较新的 DeepSeek Harness（DSH）环境，Node.js 20.3+（`package.json` 的 `engines.node`），以及 pnpm 或 npm。
 2. 获取本仓库后，在仓库目录安装运行时依赖：
 
