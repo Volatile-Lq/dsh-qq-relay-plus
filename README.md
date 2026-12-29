@@ -1,5 +1,7 @@
 # dsh-qq-relay
 
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+
 > 非腾讯官方的社区修改版（fork）。基于 [`@tencent-connect/dsh-qqbot`](https://github.com/tencent-connect/dsh-qqbot) 0.5.6 修改，遵循 MIT 许可证，详见 [LICENSE](./LICENSE)、[NOTICE.md](./NOTICE.md) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
 
 基于 [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (dsh) 的 QQ Bot 插件，将 DeepSeek AI 助手接入 QQ 私聊与群聊，并增加 **QQ 会话中转、多会话选择、QQ 文件批次、跨对话 AI 审查、模式自动切换与 QQ Markdown 适配** 等功能。
@@ -297,5 +299,3 @@ cross-review:
 ## License
 
 [MIT](./LICENSE)。完整归属与第三方依赖说明见 [NOTICE.md](./NOTICE.md) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
-
-[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
